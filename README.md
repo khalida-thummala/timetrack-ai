@@ -1,70 +1,114 @@
-# Getting Started with Create React App
+# ⏱️ TimeTrack AI – Daily Time Tracking & Analytics Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An AI-powered productivity web application that helps users track their daily activities, visualize how their 24 hours are spent, and gain meaningful insights through beautifully designed analytics dashboards.
 
-## Available Scripts
+Built using:
 
-In the project directory, you can run:
+- ⚛️ **React**
+- ⚡ **Vite**
+- 🎨 **Tailwind CSS**
+- 🔐 **Firebase Authentication**
+- 🗄️ **Firebase Realtime Database**
+## 🚀 Live Demo
 
-### `npm start`
+🔗 **Live App:** [Add your deployed link here]
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🎥 **Video Walkthrough**  
+🔗 Video Link: https://drive.google.com/drive/folders/1kv5Q_TSDK0_-mVirUJC8G7TRdSutfFD9
+## 🛠️ Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+| Category        | Technology                                  |
+|-----------------|----------------------------------------------|
+| Frontend        | React + Vite                                 |
+| Styling         | Tailwind CSS                                 |
+| Charts          | Recharts                                     |
+| Icons           | Lucide Icons                                 |
+| Backend         | Firebase Authentication                       |
+| Database        | Firebase Realtime Database                    |
+| Deployment      | GitHub Pages / Vercel / Firebase Hosting      |
+| Version Control | Git & GitHub                                  |
+## ✨ Features
 
-### `npm test`
+### 🔐 Authentication System
+- Email + password signup  
+- Login using **email OR username**  
+- Auth state persistence  
+- Secure user-specific data access  
+- Realtime Database security rules enabled  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+### 📝 Activity Management
+- Add activities: **name, category, duration**  
+- Edit activities anytime  
+- Delete activities  
+- Date-based tracking with calendar picker  
+- Prevents exceeding **1440 minutes per day**  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 🧠 Smart Validation
+- Enforces the 24-hour daily limit  
+- Username uniqueness check  
+- Instant error feedback  
+- Clean and smooth UI responses  
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+### 📊 Analytics Dashboard
+- **Pie Chart:** Time distribution per category  
+- **Bar Chart:** Duration of each activity  
+- **Stats Summary:**  
+  - Total minutes tracked  
+  - Number of activities  
+  - Number of categories used  
+- Beautiful empty-state UI  
+- Charts powered by **Recharts**  
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 🎨 UI & UX
+- Modern gradient UI using Tailwind  
+- Fully responsive design  
+- Mobile-friendly layout  
+- Smooth transitions  
+## ⚙️ How to Run the Project Locally
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 1️⃣ Clone the Repository
+```bash
+git clone <YOUR_REPO_URL>
+cd timetrack-ai
+## 2️⃣ Install Dependencies
+npm install
+### 3️⃣ Set Up Firebase
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Open **Firebase Console**
+- Create a new project → Add **Web App**
+- Enable **Email/Password Authentication**
+- Enable **Realtime Database** → *Start in Test Mode*
+- Copy your Firebase config
+- Paste it into:
+- src/config/firebase.js
+### 4️⃣ Run Dev Server
+```bash
+npm run dev
+### 🔒 Realtime Database Rules
 
-## Learn More
+These rules are required for email login + username login:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```json
+{
+  "rules": {
+    ".read": true,
+    ".write": true
+  }
+}
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🚧 Future Improvements
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Weekly & Monthly analytics  
+- Export data as **CSV / PDF**  
+- Dark mode  
+- Notifications and reminders  
+- Social sharing  
+- Mobile app version  
