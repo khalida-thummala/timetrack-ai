@@ -11,7 +11,7 @@ Built using:
 - 🗄️ **Firebase Realtime Database**
 ## 🚀 Live Demo
 
-🔗 **Live App:** [Add your deployed link here]
+🔗 **Live App:** https://timetrack-ai-ct4v-kdqylcgba-khalida-thummalas-projects.vercel.app/
 
 🎥 **Video Walkthrough**  
 🔗 Video Link: https://drive.google.com/drive/folders/1kv5Q_TSDK0_-mVirUJC8G7TRdSutfFD9
@@ -78,10 +78,13 @@ Built using:
 ```bash
 git clone <YOUR_REPO_URL>
 cd timetrack-ai
+```
 ## 2️⃣ Install Dependencies
+```bash
 npm install
+```
 ### 3️⃣ Set Up Firebase
-
+```bash
 - Open **Firebase Console**
 - Create a new project → Add **Web App**
 - Enable **Email/Password Authentication**
@@ -89,9 +92,12 @@ npm install
 - Copy your Firebase config
 - Paste it into:
 - src/config/firebase.js
+```
 ### 4️⃣ Run Dev Server
 ```bash
 npm run dev
+```
+
 ### 🔒 Realtime Database Rules
 
 These rules are required for email login + username login:
@@ -103,7 +109,7 @@ These rules are required for email login + username login:
     ".write": true
   }
 }
-
+```
 ## 🚧 Future Improvements
 
 - Weekly & Monthly analytics  
