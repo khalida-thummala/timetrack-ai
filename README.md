@@ -11,7 +11,7 @@ Built using:
 - 🗄️ **Firebase Realtime Database**
 ## 🚀 Live Demo
 
-🔗 **Live App:** https://timetrack-ai-ct4v-kdqylcgba-khalida-thummalas-projects.vercel.app/
+🔗 **Live App:** https://khalida-thummala.github.io/timetrack-ai/
 
 🎥 **Video Walkthrough**  
 🔗 Video Link: https://drive.google.com/drive/folders/1kv5Q_TSDK0_-mVirUJC8G7TRdSutfFD9
