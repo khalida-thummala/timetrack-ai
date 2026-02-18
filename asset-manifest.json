@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/timetrack-ai/static/css/main.39f446d4.css",
+    "main.js": "/timetrack-ai/static/js/main.4dd59f00.js",
+    "index.html": "/timetrack-ai/index.html",
+    "main.39f446d4.css.map": "/timetrack-ai/static/css/main.39f446d4.css.map",
+    "main.4dd59f00.js.map": "/timetrack-ai/static/js/main.4dd59f00.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.39f446d4.css",
+    "static/js/main.4dd59f00.js"
+  ]
+}
